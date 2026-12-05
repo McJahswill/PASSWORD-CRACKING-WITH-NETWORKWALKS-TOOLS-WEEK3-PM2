@@ -50,7 +50,30 @@ STEP 9 Your PDF file will open. You have completed the lab.
 <img width="612" height="383" alt="image" src="https://github.com/user-attachments/assets/b164f12c-4cf9-46f4-a031-481ce71169d4" />
 
 
+Summary: Password Cracking Using Networkwalks Tools (Week 3 – PM2) 
 
+This task demonstrates how to recover the password of an encrypted PDF using the Networkwalks Hash Calculator and Password Cracker tools.
+
+Main Steps
+
+1. Download the PDF: Download My Locked PDF1.pdf from the Networkwalks project task lab.
+
+2. Open Hash Calculator: Visit the Networkwalks Hash Calculator.
+
+3. Extract the Hash: Upload the locked PDF to generate its hash value, which starts with pdf.
+
+4. Copy the Hash: Copy the complete hash value without leaving out any characters.
+
+5. Open Password Cracker: Visit the Networkwalks Password Cracker.
+
+6. Start the Attack: Paste the copied hash into the Password Cracker and start the password-cracking process.
+
+7. Recover the Password: Wait for the tool to complete the attack and display the recovered password.
+
+8. Unlock the PDF: Open My Locked PDF1.pdf and enter the recovered password (password1).
+
+Conclusion
+The lab demonstrates how to extract a PDF hash using the Networkwalks Hash Calculator, recover its password using the Password Cracker, and successfully unlock the protected PDF file. This exercise highlights the importance of using strong passwords to protect sensitive files.
 
 
 
